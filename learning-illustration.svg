@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Learning grows here</title>
+  <desc id="desc">A warm illustration of an open book, a globe, a pencil, and a growing plant.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3eee5"/><stop offset="1" stop-color="#f7eccc"/></linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffefa"/><stop offset="1" stop-color="#e8e1d2"/></linearGradient>
+  </defs>
+  <rect width="720" height="620" rx="30" fill="url(#bg)"/>
+  <circle cx="560" cy="130" r="76" fill="#f4c86d" opacity=".48"/>
+  <circle cx="134" cy="454" r="105" fill="#c9ded0" opacity=".65"/>
+  <path d="M0 500c130-45 225-21 344 8 130 32 241 9 376-37v149H0Z" fill="#d3e1d4"/>
+  <path d="M98 470c44-26 84-28 121-6v31c-40-15-80-11-121 8Z" fill="#89b6a2" opacity=".75"/>
+  <g transform="translate(160 185)">
+    <path d="M40 34c78-25 134-12 176 18v234c-51-31-113-39-176-15Z" fill="url(#book)" stroke="#c7bfae" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M392 34c-78-25-134-12-176 18v234c51-31 113-39 176-15Z" fill="url(#book)" stroke="#c7bfae" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M256 52v234" stroke="#c4b9a5" stroke-width="5"/>
+    <path d="M72 91c45-11 83-7 111 7M72 125c45-11 83-7 111 7M72 159c45-11 83-7 111 7M329 91c-26-7-48-8-72-5M329 125c-26-7-48-8-72-5M329 159c-26-7-48-8-72-5" fill="none" stroke="#b4c7be" stroke-linecap="round" stroke-width="7"/>
+    <path d="M112 213c31-7 55-5 72 2M329 213c-26-7-48-5-72 2" fill="none" stroke="#e5c37c" stroke-linecap="round" stroke-width="7"/>
+  </g>
+  <g transform="translate(470 85)">
+    <circle cx="65" cy="65" r="55" fill="#0d8b83" stroke="#086d69" stroke-width="6"/>
+    <path d="M18 60c21-21 29-20 40-11 8 6 11 17 22 15 13-2 14-23 32-24M34 96c21-7 31-2 37 10 5 9 18 11 27 4" fill="none" stroke="#d7e9dd" stroke-width="8" stroke-linecap="round"/>
+    <path d="M65 10c-15 19-20 36-17 55 3 20 15 36 17 55M64 12c16 20 21 37 17 55-3 20-14 36-17 53" fill="none" stroke="#d7e9dd" stroke-width="5" opacity=".8"/>
+  </g>
+  <g transform="translate(75 105) rotate(-16)">
+    <rect x="0" y="0" width="24" height="190" rx="10" fill="#e8b247"/>
+    <path d="M0 14h24M0 174h24" stroke="#a8751e" stroke-width="5"/>
+    <path d="M0 190l12 29 12-29" fill="#d3a27a"/>
+  </g>
+  <g transform="translate(555 380)">
+    <path d="M35 102c0-47-4-72-19-103M36 99c3-48 24-69 58-86M34 80C9 59-9 55-30 62" fill="none" stroke="#548b70" stroke-width="8" stroke-linecap="round"/>
+    <path d="M15 2C-13-5-28-27-24-53 7-48 24-28 15 2ZM94 13c6-31 28-47 57-43-3 30-25 48-57 43ZM-26 64c-30 2-48-13-54-39 29-8 51 5 54 39Z" fill="#72a982"/>
+    <path d="M0 92h72l-10 53H10Z" fill="#c87956"/>
+    <path d="M-2 92h76" stroke="#965b45" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g fill="#e5ad42"><circle cx="118" cy="285" r="7"/><circle cx="624" cy="290" r="8"/><circle cx="450" cy="495" r="6"/></g>
+  <g fill="#6b9b7d"><circle cx="602" cy="210" r="5"/><circle cx="105" cy="365" r="5"/></g>
+</svg>
